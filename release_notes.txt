@@ -1,0 +1,6 @@
+Insurance Management System - Release Notes
+1. Created insurance management repository.
+2. Added customer and policy details.
+3. Added claims management.
+4. Updated premium and coverage details.
+5. Resolved merge conflicts.
