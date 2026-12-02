@@ -1,3 +1,4 @@
 Policy ID: 101
 Policy Type: Health Insurance
-Coverage Amount: 1500000
+Coverage Amount: 2000000
+
