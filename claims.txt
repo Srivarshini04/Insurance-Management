@@ -1,0 +1,4 @@
+Claim ID: 501
+Customer ID: 1
+Claim Amount: 50000
+Claim Status: Pending
