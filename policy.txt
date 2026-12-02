@@ -1,0 +1,3 @@
+Policy ID: 101
+Policy Type: Health Insurance
+Coverage Amount: 500000
